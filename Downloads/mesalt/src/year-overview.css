@@ -1,2 +1,4 @@
 .year-overview{width:100%;max-width:none;height:338px;margin-bottom:22px}
 @media(max-width:780px){.year-overview{height:300px}}
+.dashboard-chart-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-bottom:22px}
+.dashboard-chart-grid>.dashboard-chart-card{width:100%;max-width:none;min-width:0;height:338px;min-height:338px;flex:none;margin:0}
